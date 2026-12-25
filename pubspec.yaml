@@ -3,6 +3,7 @@ description: >-
   Keep only the latest value per key from a high-frequency stream and deliver
   them in timed batches. For market data, IoT and telemetry.
 version: 0.1.0
+repository: https://github.com/DivyanshVish/keyed_conflate
 topics:
   - stream
   - throttle
